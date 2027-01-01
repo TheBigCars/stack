@@ -1,6 +1,17 @@
 # Stack
 
-A minimalist 3D stacking game for Android.
+A minimalist 3D stacking game for Windows and Android.
+
+## Windows
+
+**[Download Stack.exe](https://github.com/TheBigCars/Stack/raw/main/Stack.exe)**
+
+1. Open the download. There is nothing to install.
+2. Windows may warn that it does not recognise the app, because it is not signed by a registered publisher. Choose **More info**, then **Run anyway**.
+
+Needs 64-bit Windows 10 or 11. To update, download it again and replace the old file. Your scores and settings are kept.
+
+## Android
 
 **[Download Stack.apk](https://github.com/TheBigCars/Stack/raw/main/Stack.apk)**
 
