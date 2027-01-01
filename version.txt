@@ -1,3 +1,3 @@
-code=9
-name=1.7.1
-sha256=7c34b070b2bfdedbdf16fdc8093bb0e57a8d75fef9e7b38ba48af63799670b9e
+code=10
+name=1.7.2
+sha256=a93a4e1866f721febd95c09da24c0f814779faf7bd101c9c9af9aa8c33d9f39d
